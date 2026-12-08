@@ -1,0 +1,1 @@
+import { useState } from 'react'; export function useLessonProgress(total){ const [completed,setCompleted]=useState([]); const markComplete=(id)=>setCompleted(items=>items.includes(id)?items:[...items,id]); return {completed,markComplete,percent:Math.round(completed.length/total*100)}; }

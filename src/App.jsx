@@ -1,0 +1,1 @@
+import React, { lazy, Suspense } from 'react'; import { PageSkeleton } from './components/loaders/PageSkeleton.jsx'; const LessonPage = lazy(() => import('./pages/LessonPage.jsx')); export default function App(){ return <Suspense fallback={<PageSkeleton/>}><LessonPage/></Suspense>; }

@@ -1,0 +1,1 @@
+export function ProgressBar({value}){return <div className="progress"><span style={{width:`${value}%`}}/></div>}

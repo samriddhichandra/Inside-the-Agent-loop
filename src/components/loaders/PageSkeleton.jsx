@@ -1,0 +1,1 @@
+export function PageSkeleton(){return <main className="shell p-8"><div className="skeleton h-8 w-40 rounded-full"/><div className="skeleton mt-8 h-20 max-w-xl rounded-2xl"/><div className="skeleton mt-8 h-96 rounded-3xl"/></main>}
